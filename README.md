@@ -7,7 +7,6 @@ Built for the Paytm AI Hackathon, Problem 2: *Wallet, use the Paytm wallet to ga
 - **Live demo:** [add your GitHub Pages link here]
 - **Demo video:** [add your Google Drive link here]
 - **Idea proposal (one page):** `Wallet_Copilot_Idea_Proposal.pdf`
-- **Pitch PDF:** `Paytm_Wallet_Copilot_Pitch.pdf`
 
 ---
 
