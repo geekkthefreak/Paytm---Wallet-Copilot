@@ -6,7 +6,8 @@ Built for the Paytm AI Hackathon, Problem 2: *Wallet, use the Paytm wallet to ga
 
 - **Live demo:** [add your GitHub Pages link here]
 - **Demo video:** [add your Google Drive link here]
-- **Pitch PDF:** [add link or file name here]
+- **Idea proposal (one page):** `Wallet_Copilot_Idea_Proposal.pdf`
+- **Pitch PDF:** `Paytm_Wallet_Copilot_Pitch.pdf`
 
 ---
 
@@ -85,12 +86,17 @@ To host it free, enable **GitHub Pages** (Settings, Pages, deploy from the main 
 
 ## Success metrics
 
-Measured through a pilot on a small user segment, with exact targets set after a baseline:
+Our proposed 45-day pilot (10,000 opted-in users, half with Copilot and half as control) is judged on one metric:
 
-- Higher average wallet balance held per active user
-- Higher share of spend paid from the wallet instead of passing through UPI
-- Conversion from nudges into credit, insurance or investment products
-- Fewer failed recurring payments
+- **Wallet-holding rate:** the share of users who keep at least ₹500 in the wallet for 30 days. Target: 20% or more, and at least 2x the control group. If it falls below 1.3x control, we drop the idea.
+
+Also tracked:
+
+- Bill-forecast error of 15% or less
+- Failed recurring payments down 50%
+- Nudge-to-product acceptance of 4% or more
+
+The targets are our assumptions, to be tested in the pilot.
 
 ## Roadmap
 
@@ -102,8 +108,11 @@ Measured through a pilot on a small user segment, with exact targets set after a
 
 ## Team
 
-- [Name, role]
-- [Name, role]
+**Team Unemployed** (Paytm AI Hackathon, theme: Wallet)
+
+- Prince Singh
+- Rushil Pal
+- Shubham Mishra
 
 ## License
 
